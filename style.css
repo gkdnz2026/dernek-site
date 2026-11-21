@@ -1,0 +1,175 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:url(resim/arkaplanresmi.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+
+/* Üst Alan */
+
+header{
+    background:#0b4f8a;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+/* Kartların Bulunduğu Alan */
+
+main{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+    padding:50px 20px;
+}
+
+/* Kart */
+
+.kart{
+   width:400px;
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(5px);
+
+    opacity: 0;
+
+    animation: kartGel 1.5s ease forwards;
+
+    transition: transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.kart:hover{
+    transform: translateY(-10px);
+    box-shadow:0 15px 25px rgba(0,0,0,0.25);
+}
+
+/* Başlık */
+
+.baslik{
+    background:#0b4f8a;
+    color:white;
+
+    height:90px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:20px;
+
+    font-size:26px;
+    font-weight:bold;
+
+    margin-bottom:20px;
+
+    transition:0.3s;
+}
+
+.baslik:hover {
+    transform: scale(0.95);
+}
+
+/* Açıklama */
+
+.aciklama{
+    background-color: #817f7f;
+
+    min-height:110px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    font-size:17px;
+    line-height:1.6;
+
+    margin-bottom:25px;
+}
+
+/* Görseller */
+
+.gorseller{
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+
+}
+
+.gorsel{
+    width:170px;
+    height:140px;
+
+    overflow:hidden;
+
+    border-radius:15px;
+
+    background-color: #817f7f;
+}
+
+.gorsel img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+@keyframes kartGel{
+
+    from{
+        opacity: 0;
+        transform: translateY(-100px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* Mobil */
+
+@media(max-width:768px){
+
+    .kart{
+        width:100%;
+    }
+
+    .gorseller{
+        flex-direction:column;
+    }
+
+    .gorsel{
+        width:100%;
+    }
+
+}
