@@ -1,0 +1,229 @@
+
+@charset "utf-8";
+/* CSS Document */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* HEADER */
+
+header {
+    background-color: #36C;
+    height: 70px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #dce9df;
+    gap: 15px;
+}
+
+#resim img {
+    position: absolute;
+    left: 100px;
+}
+.buttons{
+	display:flex;
+	gap:10px;
+	}
+
+/* ANİMASYONLU BUTON */
+
+.buttons a {
+    text-decoration: none;
+    position: relative;
+    display: block;
+    width: 115px;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    color: white;
+    border: 2px solid white;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: bold;
+    overflow: hidden;
+    transition: all 0.5s;
+    z-index: 1;
+	
+}
+
+.buttons a:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    border-top: 20px solid white;
+    border-bottom: 20px solid white;
+    border-right: 20px solid transparent;
+    transition: all 0.5s;
+    z-index: -1;
+    transform: translateX(-100%);
+}
+
+.buttons a:hover:before {
+    transform: translateX(0%);
+}
+
+.buttons a:after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    border-top: 20px solid white;
+    border-bottom: 20px solid white;
+    border-left: 20px solid transparent;
+    transition: all 0.5s;
+    z-index: -1;
+    transform: translateX(100%);
+}
+
+.buttons a:hover:after {
+    transform: translateX(0%);
+}
+
+.buttons a:hover {
+    color: #36C;
+}
+
+/* Tema değiştirme butonu */
+
+#temaButonu {
+    width: 40px;
+    height: 40px;
+    border: 2px solid white;
+    border-radius: 50%;
+    background: transparent;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 70px;
+}
+
+/* KOYU TEMA */
+
+body.koyu {
+    background: #121212;
+    color: white;
+}
+
+body.koyu header {
+    background: #222;
+}
+
+body.koyu .kart {
+    background: #333;
+    color: white;
+}
+
+body.koyu .aciklama {
+    background: #444;
+    color: white;
+}
+
+body.koyu .baslik {
+    background: #222;
+}
+
+/* KOYU TEMA */
+
+body.koyu {
+    background-color: #121212;
+    color: white;
+}
+
+/* ÜST ALAN */
+
+body.koyu header {
+    background-color: #1e1e1e;
+    color: white;
+    border-bottom: 1px solid #444;
+}
+
+/* KARŞILAMA ALANI */
+
+body.koyu .karsilamaalani {
+    background-color: #172b27;
+}
+
+/* KARTLAR */
+
+body.koyu .kart {
+    background: #252525;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+/* KART BAŞLIKLARI */
+
+body.koyu .baslik {
+    background-color: #164b40;
+    color: white;
+}
+
+/* AÇIKLAMA ALANLARI */
+
+body.koyu .aciklama {
+    background-color: #333333;
+    color: white;
+}
+
+/* GÖRSEL ALANLARI */
+
+body.koyu .gorsel {
+    background-color: #3a3a3a;
+    color: white;
+}
+
+/* BAĞLANTILAR */
+
+body.koyu a {
+    color: white;
+}
+
+/* BUTONLAR */
+
+body.koyu #temaButonu {
+    background-color: #333;
+    color: white;
+    border-color: white;
+}
+
+/* KARŞILAMA ALANI */
+
+.karsilamaalani {
+    background-color: #0C7E65;
+    width: 100%;
+    height: 500px;
+
+    display: flex;
+    align-items: center;
+}
+
+/* KARŞILAMA ALANI */
+
+.karsilamaalani img {
+    margin: 45px 45px 10px 45px;
+    height: auto;
+}
+.karsilamaalani p{
+font-family: "gf_IBM_Plex_Serif variant2", Tofu, "IBM Plex Serif";
+
+font-size: 28px;
+text-align: center;
+}
+
+#kartlar{
+    border-top:1px solid #121212;
+    padding: 0;
+    margin: 0;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>EĞİTİM DESTEĞİ</title>
+<link rel="stylesheet" href="sekmeler.css" />
+</head>
+
+<body>
+
+	<header>
+    
+    <div id="resim">
+    <a href="index.html">
+    <img src="resim/logobyz.png" alt="logo" width="130" />
+    </a>
+    </a>
+    
+    <div class="buttons" >
+    <a href="#">ANA SAYFA</a>
+    <a href="#">ETKİNLİKLER</a>
+    <a href="#">KAMPANYALAR</a>
+    <a href="#">İMZA</a>
+    <a href="#">İLETİŞİM</a>
+    <button id="temaButonu">🌙</button>
+    </div>
+    </header>
+    <main>
+     	<div class="karsilamaalani">
+        	<div id="slogann">
+                <img src="resim/sekmeslogan/egitim.webp" alt="slogan" width="410" />
+            </div>
+            <div id="girismetni">    
+                <p>Eğitimle Aydınlanan Yarınlar
+            
+Eğitim, daha bilinçli, güçlü ve umut dolu bir geleceğin temelidir. Derneğimiz olarak her bireyin nitelikli bilgiye ulaşabilmesini desteklemeyi, öğrenme fırsatlarını artırmayı ve eğitim alanında fırsat eşitliğine katkı sağlamayı amaçlıyoruz.
+
+Bu doğrultuda eğitim faaliyetlerimizle çocukların, gençlerin ve yetişkinlerin kişisel ve akademik gelişimlerini destekliyor; bilgiye erişimi kolaylaştıran, paylaşımı teşvik eden ve geleceğe ışık tutan çalışmalar yürütüyoruz.
+
+Çünkü inanıyoruz ki eğitimle güçlenen her birey, daha aydınlık bir toplumun inşasına katkı sağlar.
+                </p>
+            </div>
+        </div>
+
+        <div id="kartlar">
+            <img src="resim/sekmeslogan/kartlar.png" alt="kartlar" width="1350">
+        </div>
+    </main>
+	
+    <script>
+    const temaButonu = document.getElementById("temaButonu");
+
+    temaButonu.onclick = function() {
+
+        document.body.classList.toggle("koyu");
+
+        if (document.body.classList.contains("koyu")) {
+            temaButonu.innerHTML = "☀️";
+        } else {
+            temaButonu.innerHTML = "🌙";
+        }
+
+    };
+</script>
+</body>
+</html>
