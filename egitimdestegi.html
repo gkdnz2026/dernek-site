@@ -1,66 +1,158 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-<title>EĞİTİM DESTEĞİ</title>
-<link rel="stylesheet" href="sekmeler.css" />
-</head>
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<body>
+    <title>Eğitim Desteği</title>
 
-	<header>
-    
-    <div id="resim">
-    <a href="index.html">
-    <img src="resim/logobyz.png" alt="logo" width="130" />
-    </a>
-    </a>
-    
-    <div class="buttons" >
-    <a href="#">ANA SAYFA</a>
-    <a href="#">ETKİNLİKLER</a>
-    <a href="#">KAMPANYALAR</a>
-    <a href="#">İMZA</a>
-    <a href="#">İLETİŞİM</a>
-    <button id="temaButonu">🌙</button>
-    </div>
+    <link rel="stylesheet" href="sekmeler.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div id="resim">
+        <a href="index.html">
+          <img src="resim/logobyz.png" alt="Dernek logosu" />
+        </a>
+      </div>
+
+      <nav class="buttons">
+        <a href="index.html">ANA SAYFA</a>
+        <a href="#">ETKİNLİKLER</a>
+        <a href="#">KAMPANYALAR</a>
+        <a href="#">İMZA</a>
+        <a href="#">İLETİŞİM</a>
+
+        <button id="temaButonu" aria-label="Temayı değiştir">🌙</button>
+      </nav>
     </header>
+
     <main>
-     	<div class="karsilamaalani">
-        	<div id="slogann">
-                <img src="resim/sekmeslogan/egitim.webp" alt="slogan" width="410" />
-            </div>
-            <div id="girismetni">    
-                <p>Eğitimle Aydınlanan Yarınlar
-            
-Eğitim, daha bilinçli, güçlü ve umut dolu bir geleceğin temelidir. Derneğimiz olarak her bireyin nitelikli bilgiye ulaşabilmesini desteklemeyi, öğrenme fırsatlarını artırmayı ve eğitim alanında fırsat eşitliğine katkı sağlamayı amaçlıyoruz.
-
-Bu doğrultuda eğitim faaliyetlerimizle çocukların, gençlerin ve yetişkinlerin kişisel ve akademik gelişimlerini destekliyor; bilgiye erişimi kolaylaştıran, paylaşımı teşvik eden ve geleceğe ışık tutan çalışmalar yürütüyoruz.
-
-Çünkü inanıyoruz ki eğitimle güçlenen her birey, daha aydınlık bir toplumun inşasına katkı sağlar.
-                </p>
-            </div>
+      <!-- KARŞILAMA ALANI -->
+      <section class="karsilamaalani">
+        <div id="slogann">
+          <img
+            src="resim/sekmeslogan/egitim.webp"
+            alt="Eğitim desteği sloganı"
+          />
         </div>
 
-        <div id="kartlar">
-            <img src="resim/sekmeslogan/kartlar.png" alt="kartlar" width="1350">
+        <div id="girismetni">
+          <h1>Eğitimle Aydınlanan Yarınlar</h1>
+
+          <p>
+            Eğitim, daha bilinçli, güçlü ve umut dolu bir geleceğin temelidir.
+            Derneğimiz olarak her bireyin nitelikli bilgiye ulaşabilmesini
+            desteklemeyi, öğrenme fırsatlarını artırmayı ve eğitim alanında
+            fırsat eşitliğine katkı sağlamayı amaçlıyoruz.
+          </p>
+
+          <p>
+            Bu doğrultuda eğitim faaliyetlerimizle çocukların, gençlerin ve
+            yetişkinlerin kişisel ve akademik gelişimlerini destekliyor; bilgiye
+            erişimi kolaylaştıran, paylaşımı teşvik eden ve geleceğe ışık tutan
+            çalışmalar yürütüyoruz.
+          </p>
+
+          <p>
+            Çünkü inanıyoruz ki eğitimle güçlenen her birey, daha aydınlık bir
+            toplumun inşasına katkı sağlar.
+          </p>
         </div>
+      </section>
+
+      <!-- DERNEK SLOGANLARI -->
+      <div id="alan2">
+        <section id="kartlar">
+          <img
+            src="resim/sekmeslogan/kartlar.png"
+            alt="Derneğimizin amaçları"
+          />
+        </section>
+      </div>
+      <!-- EĞİTİM FAALİYETLERİ -->
+      <section class="egitimalan">
+        <div class="bolumbaslik">
+          <h2>Eğitim Faaliyetlerimiz</h2>
+
+          <p>
+            Bilgiye erişimi artırmak ve öğrenme fırsatlarını desteklemek için
+            çalışmalar yürütüyoruz.
+          </p>
+        </div>
+
+        <div class="egitimkartlari">
+          <article class="egitimkart">
+            <div class="kartikon">📚</div>
+
+            <h3>Öğrenme Desteği</h3>
+
+            <p>
+              Öğrencilerin akademik gelişimlerine katkı sağlamak ve öğrenme
+              süreçlerini desteklemek amacıyla eğitim çalışmalarına önem
+              veriyoruz.
+            </p>
+          </article>
+
+          <article class="egitimkart">
+            <div class="kartikon">💻</div>
+
+            <h3>Teknoloji ve Bilgi</h3>
+
+            <p>
+              Dijital bilgiye erişimi artırmayı ve teknoloji alanındaki öğrenme
+              fırsatlarını yaygınlaştırmayı hedefliyoruz.
+            </p>
+          </article>
+
+          <article class="egitimkart">
+            <div class="kartikon">🤝</div>
+
+            <h3>Fırsat Eşitliği</h3>
+
+            <p>
+              Eğitim imkânlarına erişimde destekleyici çalışmalar yürütüyor ve
+              öğrenmenin herkes için ulaşılabilir olmasını önemsiyoruz.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ALT ALAN -->
+      <section class="alan1">
+        <div class="altalanicerik">
+          <h2>Birlikte Daha Aydınlık Bir Gelecek</h2>
+
+          <p>
+            Eğitim, dayanışma ve ortak çabayla daha güçlü bir toplum için
+            çalışıyoruz.
+          </p>
+        </div>
+      </section>
     </main>
-	
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 Dernek | Tüm hakları saklıdır.</p>
+
+      <p>Birlikte daha iyi bir dünya mümkün.</p>
+    </footer>
+
+    <!-- TEMA DEĞİŞTİRME -->
     <script>
-    const temaButonu = document.getElementById("temaButonu");
+      const temaButonu = document.getElementById("temaButonu");
 
-    temaButonu.onclick = function() {
-
+      temaButonu.onclick = function () {
         document.body.classList.toggle("koyu");
 
         if (document.body.classList.contains("koyu")) {
-            temaButonu.innerHTML = "☀️";
+          temaButonu.innerHTML = "☀️";
         } else {
-            temaButonu.innerHTML = "🌙";
+          temaButonu.innerHTML = "🌙";
         }
-
-    };
-</script>
-</body>
+      };
+    </script>
+  </body>
 </html>

@@ -1,6 +1,6 @@
-
 @charset "utf-8";
-/* CSS Document */
+
+/* GENEL AYARLAR */
 
 * {
     margin: 0;
@@ -9,62 +9,88 @@
     font-family: 'Segoe UI', sans-serif;
 }
 
+body {
+    background-color: #f4f7f6;
+    color: #222;
+    overflow-x: hidden;
+    transition: background 0.3s, color 0.3s;
+}
+
+
 /* HEADER */
 
 header {
     background-color: #36C;
-    height: 70px;
+    min-height: 70px;
     width: 100%;
+
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: space-between;
+
+    padding: 10px 5%;
     border-bottom: 1px solid #dce9df;
-    gap: 15px;
 }
 
 #resim img {
-    position: absolute;
-    left: 100px;
+    width: 130px;
+    display: block;
 }
-.buttons{
-	display:flex;
-	gap:10px;
-	}
 
-/* ANİMASYONLU BUTON */
+
+/* MENÜ */
+
+.buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* ANİMASYONLU BUTONLAR */
 
 .buttons a {
     text-decoration: none;
     position: relative;
+
     display: block;
     width: 115px;
     height: 40px;
+
     text-align: center;
     line-height: 40px;
+
     color: white;
     border: 2px solid white;
+
     font-size: 13px;
     letter-spacing: 1px;
-    text-transform: uppercase;
     font-weight: bold;
+
     overflow: hidden;
     transition: all 0.5s;
     z-index: 1;
-	
 }
 
 .buttons a:before {
     content: "";
+
     position: absolute;
     top: 0;
     left: 0;
     bottom: 0;
     right: 0;
+
     border-top: 20px solid white;
     border-bottom: 20px solid white;
     border-right: 20px solid transparent;
+
     transition: all 0.5s;
     z-index: -1;
+
     transform: translateX(-100%);
 }
 
@@ -74,16 +100,20 @@ header {
 
 .buttons a:after {
     content: "";
+
     position: absolute;
     top: 0;
     left: 0;
     bottom: 0;
     right: 0;
+
     border-top: 20px solid white;
     border-bottom: 20px solid white;
     border-left: 20px solid transparent;
+
     transition: all 0.5s;
     z-index: -1;
+
     transform: translateX(100%);
 }
 
@@ -95,44 +125,220 @@ header {
     color: #36C;
 }
 
-/* Tema değiştirme butonu */
+
+/* TEMA BUTONU */
 
 #temaButonu {
     width: 40px;
     height: 40px;
+
     border: 2px solid white;
     border-radius: 50%;
+
     background: transparent;
     color: white;
+
     font-size: 20px;
     cursor: pointer;
-    margin-left: 70px;
+
+    transition: 0.3s;
 }
 
-/* KOYU TEMA */
+#temaButonu:hover {
+    transform: scale(1.1);
+}
 
-body.koyu {
-    background: #121212;
+
+/* KARŞILAMA ALANI */
+
+.karsilamaalani {
+    background-color: #0C7E65;
+    width: 100%;
+    min-height: 500px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 30px;
+    padding: 40px 5%;
+}
+
+#slogann {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+#slogann img {
+    width: 100%;
+    max-width: 410px;
+    height: auto;
+}
+
+#girismetni {
+    flex: 1;
+    max-width: 750px;
     color: white;
 }
 
-body.koyu header {
-    background: #222;
+#girismetni h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
 }
 
-body.koyu .kart {
-    background: #333;
+#girismetni p {
+    font-family: "IBM Plex Serif", Georgia, serif;
+    font-size: 20px;
+    line-height: 1.8;
+    text-align: justify;
+
+    margin-bottom: 15px;
+}
+
+
+/* SLOGAN KARTLARI GÖRSELİ */
+#alan2{
+    background-color: #b0ffee;
+}
+
+#kartlar {
+    width: 100%;
+    padding: 30px 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+
+#kartlar img {
+    display: block;
+    width: 100%;
+    max-width: 1350px;
+    height: auto;
+}
+
+
+/* EĞİTİM ALANI */
+
+.egitimalan {
+    padding: 70px 8%;
+    background-color: #0C7E65;
+}
+
+.bolumbaslik {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.bolumbaslik h2 {
+    font-size: 35px;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.bolumbaslik p {
+    font-size: 18px;
+    color: #ffffff;
+}
+
+
+/* EĞİTİM KARTLARI */
+
+.egitimkartlari {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.egitimkart {
+    background-color: #f4f7f6;
+
+    width: 300px;
+    min-height: 280px;
+
+    padding: 30px;
+    border-radius: 15px;
+
+    text-align: center;
+
+    border: 1px solid #e0e7e4;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.egitimkart:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.kartikon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.egitimkart h3 {
+    color: #0C7E65;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.egitimkart p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #444;
+}
+
+
+/* ALT ALAN */
+
+.alan1 {
+    background-color: #0C7E65;
+    width: 100%;
+    padding: 70px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.altalanicerik {
+    text-align: center;
     color: white;
 }
 
-body.koyu .aciklama {
-    background: #444;
-    color: white;
+.altalanicerik h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
 }
 
-body.koyu .baslik {
-    background: #222;
+.altalanicerik p {
+    font-size: 18px;
+    line-height: 1.7;
 }
+
+
+/* FOOTER */
+
+footer {
+    background-color: #183c35;
+    color: white;
+
+    padding: 25px;
+    text-align: center;
+}
+
+footer p {
+    margin: 8px;
+    font-size: 14px;
+}
+
 
 /* KOYU TEMA */
 
@@ -141,89 +347,204 @@ body.koyu {
     color: white;
 }
 
-/* ÜST ALAN */
-
 body.koyu header {
     background-color: #1e1e1e;
-    color: white;
     border-bottom: 1px solid #444;
 }
-
-/* KARŞILAMA ALANI */
 
 body.koyu .karsilamaalani {
     background-color: #172b27;
 }
 
-/* KARTLAR */
-
-body.koyu .kart {
-    background: #252525;
-    color: white;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+body.koyu #kartlar {
+    background-color: #121212;
 }
 
-/* KART BAŞLIKLARI */
-
-body.koyu .baslik {
-    background-color: #164b40;
-    color: white;
+body.koyu .egitimalan {
+    background-color: #121212;
 }
 
-/* AÇIKLAMA ALANLARI */
-
-body.koyu .aciklama {
-    background-color: #333333;
-    color: white;
+body.koyu .bolumbaslik h2 {
+    color: #6dd5b5;
 }
 
-/* GÖRSEL ALANLARI */
-
-body.koyu .gorsel {
-    background-color: #3a3a3a;
-    color: white;
+body.koyu .bolumbaslik p {
+    color: #ccc;
 }
 
-/* BAĞLANTILAR */
-
-body.koyu a {
+body.koyu .egitimkart {
+    background-color: #252525;
     color: white;
+    border-color: #444;
 }
 
-/* BUTONLAR */
+body.koyu .egitimkart h3 {
+    color: #6dd5b5;
+}
+
+body.koyu .egitimkart p {
+    color: #ddd;
+}
+
+body.koyu .alan1 {
+    background-color: #172b27;
+}
+
+body.koyu footer {
+    background-color: #080808;
+}
 
 body.koyu #temaButonu {
     background-color: #333;
     color: white;
-    border-color: white;
 }
 
-/* KARŞILAMA ALANI */
 
-.karsilamaalani {
-    background-color: #0C7E65;
-    width: 100%;
-    height: 500px;
+/* TABLET VE KÜÇÜK EKRANLAR */
 
-    display: flex;
-    align-items: center;
+@media screen and (max-width: 1000px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .karsilamaalani {
+        flex-direction: column;
+        height: auto;
+        padding: 40px 25px;
+    }
+
+    #girismetni {
+        width: 100%;
+    }
+
+    #slogann img {
+        max-width: 350px;
+    }
+
 }
 
-/* KARŞILAMA ALANI */
 
-.karsilamaalani img {
-    margin: 45px 45px 10px 45px;
-    height: auto;
-}
-.karsilamaalani p{
-font-family: "gf_IBM_Plex_Serif variant2", Tofu, "IBM Plex Serif";
+/* TELEFON */
 
-font-size: 28px;
-text-align: center;
-}
+@media screen and (max-width: 600px) {
 
-#kartlar{
-    border-top:1px solid #121212;
-    padding: 0;
-    margin: 0;
+    /* HEADER */
+
+    header {
+        width: 100%;
+        padding: 15px 10px;
+    }
+
+    #resim img {
+        width: 100px;
+    }
+
+    .buttons {
+        gap: 8px;
+        width: 100%;
+    }
+
+    .buttons a {
+        width: 105px;
+        height: 35px;
+        line-height: 35px;
+        font-size: 11px;
+    }
+
+    #temaButonu {
+        width: 35px;
+        height: 35px;
+    }
+
+
+    /* KARŞILAMA */
+
+    .karsilamaalani {
+        padding: 30px 15px;
+        gap: 20px;
+    }
+
+    #slogann img {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    #girismetni h1 {
+        font-size: 25px;
+    }
+
+    #girismetni p {
+        font-size: 16px;
+        line-height: 1.8;
+        text-align: left;
+    }
+
+
+    /* KARTLAR */
+
+    #kartlar {
+        padding: 15px 0;
+    }
+
+    #kartlar img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* EĞİTİM */
+
+    .egitimalan {
+        padding: 45px 15px;
+    }
+
+    .bolumbaslik h2 {
+        font-size: 27px;
+    }
+
+    .bolumbaslik p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .egitimkartlari {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .egitimkart {
+        width: 100%;
+        max-width: 400px;
+    }
+
+
+    /* ALT ALAN */
+
+    .alan1 {
+        padding: 45px 20px;
+    }
+
+    .altalanicerik h2 {
+        font-size: 25px;
+    }
+
+    .altalanicerik p {
+        font-size: 16px;
+    }
+
+
+    /* FOOTER */
+
+    footer p {
+        font-size: 13px;
+    }
+
 }
