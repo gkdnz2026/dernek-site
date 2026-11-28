@@ -23,10 +23,15 @@ a{
 /* Üst Alan */
 
 header{
+    display: flex;
+
     background:#0b4f8a;
     color:white;
     text-align:center;
+    justify-content: center;
     padding:40px 20px;
+
+    border-bottom: 1px solid #080808;
 }
 
 header h1{
@@ -152,6 +157,160 @@ main{
     object-fit:cover;
 }
 
+/* SLOGAN KARTLARI GÖRSELİ */
+
+
+#kartlar {
+    width: 100%;
+    padding: 30px 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+
+#kartlar img {
+    display: block;
+    width: 100%;
+    max-width: 1350px;
+    height: auto;
+}
+
+/* FOOTER */
+
+footer {
+    color: rgb(0, 0, 0);
+
+    padding: 25px;
+    text-align: center;
+    width: 100%;
+}
+
+footer p {
+    margin: 8px;
+    font-size: 20px;
+}
+
+/* KOYU TEMA */
+
+body.koyu {
+    background-color: #171D27;
+    color: #E8EDF4;
+}
+
+/* Üst alan */
+
+body.koyu header {
+    background-color: #222D3B;
+    color: #FFFFFF;
+    border-bottom: 1px solid #39485A;
+}
+
+/* Kartlar */
+
+body.koyu .kart {
+    background: rgba(34, 45, 59, 0.90);
+    color: #E8EDF4;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.35);
+}
+
+/* Kart başlıkları */
+
+body.koyu .baslik {
+    background-color: #315B70;
+    color: #A5E8D9;
+}
+
+/* Açıklamalar */
+
+body.koyu .aciklama {
+    background-color: #344253;
+    color: #E8EDF4;
+}
+
+/* Görsellerin arka planı */
+
+body.koyu .gorsel {
+    background-color: #344253;
+}
+
+/* Slogan alanı */
+
+body.koyu #kartlar {
+    background-color: #171D27;
+}
+
+/* Footer */
+
+body.koyu footer {
+    
+    color: #DCE5EF;
+}
+
+/* Tema butonu */
+
+body.koyu #temaButonu {
+    background-color: #344253;
+    color: #A5E8D9;
+    border-color: #A5E8D9;
+}
+
+/* Tema butonu hover */
+
+body.koyu #temaButonu:hover {
+    background-color: #456477;
+}
+
+/* Açık tema */
+body {
+    background-image: url("resim/arkaplanresmi.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+/* Koyu tema */
+body.koyu {
+    background-image: url("resim/arkaplanresmikoyu.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* TEMA BUTONU */
+
+#temaButonu {
+    margin-left: 200px;
+    margin-bottom: 50px;
+
+    width: 40px;
+    height: 40px;
+
+    border: 2px solid white;
+    border-radius: 50%;
+
+    background: transparent;
+    color: white;
+
+    font-size: 20px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#temaButonu:hover {
+    transform: scale(1.1);
+}
+
+#baslikk{
+    margin-left: 276px;
+}
+
 @keyframes kartGel{
 
     from{
@@ -165,6 +324,7 @@ main{
     }
 
 }
+
 
 /* Mobil */
 

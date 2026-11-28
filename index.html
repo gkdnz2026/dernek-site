@@ -9,8 +9,11 @@
 
   <body>
     <header>
-      <h1>DENGEZ DERNEĞİ</h1>
-      <p>Birlikte Daha Güçlü Geleceğe</p>
+      <div id="baslikk">
+        <h1>DENGEZ DERNEĞİ</h1>
+        <p>Birlikte Daha Güçlü Geleceğe</p>
+      </div>
+      <button id="temaButonu" aria-label="Temayı değiştir">🌙</button>
     </header>
 
     <main>
@@ -65,6 +68,27 @@
           <div class="gorsel">Görsel Alanı</div>
         </div>
       </div>
+
+      <!-- FOOTER -->
+      <footer>
+        <p>© 2026 Dernek | Tüm hakları saklıdır.</p>
+
+        <p>Birlikte daha iyi bir dünya mümkün.</p>
+      </footer>
     </main>
+
+    <script>
+      const temaButonu = document.getElementById("temaButonu");
+
+      temaButonu.onclick = function () {
+        document.body.classList.toggle("koyu");
+
+        if (document.body.classList.contains("koyu")) {
+          temaButonu.innerHTML = "☀️";
+        } else {
+          temaButonu.innerHTML = "🌙";
+        }
+      };
+    </script>
   </body>
 </html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eğitim Etkinlikleri</title>
+    <link rel="stylesheet" href="egitimetkinlikler.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div id="resim">
+        <a href="index.html">
+          <img src="resim/logobyz.png" alt="Dernek logosu" />
+        </a>
+      </div>
+
+      <nav class="buttons">
+        <a href="egitimdestegi.html">ANA SAYFA</a>
+        <a href="egitimetkinlikler.html">ETKİNLİKLER</a>
+        <a href="#">KAMPANYALAR</a>
+        <a href="#">İMZA</a>
+        <a href="#">İLETİŞİM</a>
+      </nav>
+
+      <button id="temaButonu" aria-label="Temayı değiştir">🌙</button>
+    </header>
+
+    <!-- ANA İÇERİK -->
+    <main>
+      <!-- SAYFA BAŞLIĞI -->
+      <section class="baslik-alani">
+        <h1>Eğitim Etkinliklerimiz</h1>
+
+        <p>
+          Her çocuğun kaliteli eğitime ulaşabilmesi için birlikte çalışıyor,
+          geleceğe umut oluyoruz.
+        </p>
+      </section>
+
+      <!-- ETKİNLİKLER -->
+      <section id="alan1">
+        <article class="etkinlik-kart">
+          <div class="logo">
+            <img src="resim/anonimlogo.png" alt="Eğitim desteği" />
+          </div>
+
+          <div class="aciklama">
+            <span class="kategori">EĞİTİM</span>
+            <h3>Ücretsiz Eğitim ve Etüt Desteği</h3>
+
+            <p>
+              Maddi imkânı kısıtlı öğrencilere ücretsiz ders desteği ve sınav
+              hazırlık eğitimi sağlıyoruz.
+            </p>
+
+            <a href="#" class="detay">Detaylı Bilgi →</a>
+          </div>
+        </article>
+
+        <article class="etkinlik-kart">
+          <div class="logo">
+            <img src="resim/anonimlogo.png" alt="Kitap ve kırtasiye yardımı" />
+          </div>
+
+          <div class="aciklama">
+            <span class="kategori">YARDIMLAŞMA</span>
+            <h3>Kitap ve Kırtasiye Yardımı</h3>
+
+            <p>
+              İhtiyaç sahibi öğrencilere kitap, defter, kalem ve diğer eğitim
+              malzemelerini ulaştırıyoruz.
+            </p>
+
+            <a href="#" class="detay">Detaylı Bilgi →</a>
+          </div>
+        </article>
+
+        <article class="etkinlik-kart">
+          <div class="logo">
+            <img src="resim/anonimlogo.png" alt="Kodlama atölyesi" />
+          </div>
+
+          <div class="aciklama">
+            <span class="kategori">TEKNOLOJİ</span>
+            <h3>Teknoloji ve Kodlama Atölyesi</h3>
+
+            <p>
+              Öğrencilere temel bilgisayar kullanımı, yazılım ve kodlama
+              alanlarında eğitim veriyoruz.
+            </p>
+
+            <a href="#" class="detay">Detaylı Bilgi →</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 Dernek | Tüm hakları saklıdır.</p>
+      <p>Birlikte daha iyi bir dünya mümkün.</p>
+    </footer>
+
+    <!-- TEMA DEĞİŞTİRME -->
+    <script>
+      const temaButonu = document.getElementById("temaButonu");
+
+      temaButonu.onclick = function () {
+        document.body.classList.toggle("koyu");
+
+        if (document.body.classList.contains("koyu")) {
+          temaButonu.innerHTML = "☀️";
+        } else {
+          temaButonu.innerHTML = "🌙";
+        }
+      };
+    </script>
+  </body>
+</html>
