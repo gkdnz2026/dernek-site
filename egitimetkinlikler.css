@@ -552,43 +552,200 @@ body.koyu footer p {
     color: #B8C9C1;
 }
 
+/* RESPONSIVE - TABLET VE TELEFON */
 
-/* MOBİL UYUMLULUK */
+/* TABLET */
 
-@media (max-width: 850px) {
+@media (min-width: 451px) and (max-width: 1024px) {
 
     header {
-        flex-wrap: wrap;
-        justify-content: center;
+        padding: 15px 3%;
         gap: 15px;
     }
 
+    #resim img {
+        width: 105px;
+    }
+
     .buttons {
-        flex-wrap: wrap;
-        margin: 0;
+        gap: 7px;
+    }
+
+    .buttons a {
+        width: 100px;
+        font-size: 11px;
+        letter-spacing: 0;
     }
 
     #temaButonu {
-        flex-shrink: 0;
-    }
-
-    .baslik-alani h1 {
-        font-size: 26px;
-    }
-}
-
-@media (max-width: 450px) {
-
-    .buttons a {
-        width: 105px;
-        font-size: 11px;
-    }
-
-    .etkinlik-kart {
-        width: 100%;
+        width: 38px;
+        height: 38px;
     }
 
     .baslik-alani {
-        padding-top: 35px;
+        padding: 45px 20px 30px;
+    }
+
+    .baslik-alani h1 {
+        font-size: 28px;
+    }
+
+    #alan1 {
+        padding: 30px 3% 50px;
+        gap: 20px;
+    }
+
+    .etkinlik-kart {
+        width: calc(50% - 20px);
+        min-height: 370px;
+    }
+
+    footer {
+        padding: 20px;
+    }
+}
+
+
+/* TELEFON */
+
+@media (max-width: 450px) {
+
+    /* HEADER */
+
+    header {
+        flex-direction: column;
+        padding: 15px 10px;
+        gap: 15px;
+    }
+
+    #resim img {
+        width: 100px;
+    }
+
+    /* MENÜ */
+
+    .buttons {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .buttons a {
+        width: 105px;
+        height: 38px;
+        line-height: 38px;
+        font-size: 11px;
+    }
+
+    /* TEMA BUTONU */
+
+    #temaButonu {
+        width: 38px;
+        height: 38px;
+    }
+
+    /* SAYFA BAŞLIĞI */
+
+    .baslik-alani {
+        padding: 35px 15px 25px;
+    }
+
+    .baslik-alani h1 {
+        font-size: 23px;
+    }
+
+    .baslik-alani p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    /* ETKİNLİK ALANI */
+
+    #alan1 {
+        padding: 25px 15px 40px;
+        gap: 20px;
+    }
+
+    /* KARTLAR */
+
+    .etkinlik-kart {
+        width: 100%;
+        max-width: 350px;
+        min-height: auto;
+        padding: 20px;
+    }
+
+    /* KART GÖRSELLERİ */
+
+    .logo img {
+        width: 110px;
+        height: 110px;
+    }
+
+    /* KART YAZILARI */
+
+    .kategori {
+        font-size: 10px;
+    }
+
+    .aciklama h3 {
+        font-size: 17px;
+    }
+
+    .aciklama p {
+        font-size: 13px;
+    }
+
+    /* DETAY BUTONU */
+
+    .detay {
+        padding: 9px 18px;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 20px 10px;
+    }
+
+    footer p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+}
+
+
+/* KÜÇÜK TELEFONLAR */
+
+@media (max-width: 350px) {
+
+    #resim img {
+        width: 85px;
+    }
+
+    .buttons {
+        gap: 6px;
+    }
+
+    .buttons a {
+        width: 95px;
+        font-size: 10px;
+    }
+
+    .baslik-alani h1 {
+        font-size: 20px;
+    }
+
+    .baslik-alani p {
+        font-size: 13px;
+    }
+
+    .etkinlik-kart {
+        padding: 15px;
+    }
+
+    .logo img {
+        width: 95px;
+        height: 95px;
     }
 }

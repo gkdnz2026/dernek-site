@@ -647,33 +647,92 @@ body.koyu footer p {
 }
 
 
-/* TABLET VE KÜÇÜK EKRANLAR */
+/* RESPONSIVE TASARIM */
 
-@media screen and (max-width: 1000px) {
+/* TABLET */
+
+@media screen and (min-width: 601px) and (max-width: 1000px) {
+
+    /* HEADER */
 
     header {
-        flex-direction: column;
-        gap: 15px;
-        padding: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 20px 15px;
+    }
+
+    #resim img {
+        width: 110px;
     }
 
     .buttons {
         flex-wrap: wrap;
         justify-content: center;
+        gap: 8px;
     }
+
+    .buttons a {
+        width: 105px;
+        font-size: 12px;
+    }
+
+    /* KARŞILAMA ALANI */
 
     .karsilamaalani {
         flex-direction: column;
-        height: auto;
-        padding: 40px 25px;
+        min-height: auto;
+        padding: 40px 30px;
+        gap: 30px;
     }
 
-    #girismetni {
+    #slogann {
+        justify-content: center;
         width: 100%;
     }
 
     #slogann img {
+        width: 100%;
         max-width: 350px;
+    }
+
+    #girismetni {
+        width: 100%;
+        max-width: 750px;
+    }
+
+    #girismetni h1 {
+        font-size: 29px;
+    }
+
+    #girismetni p {
+        font-size: 18px;
+    }
+
+    /* EĞİTİM ALANI */
+
+    .egitimalan {
+        padding: 55px 5%;
+    }
+
+    .bolumbaslik h2 {
+        font-size: 30px;
+    }
+
+    .egitimkartlari {
+        gap: 20px;
+    }
+
+    .egitimkart {
+        width: calc(50% - 20px);
+        min-height: 260px;
+        padding: 25px;
+    }
+
+    /* ALT ALAN */
+
+    .alan1 {
+        padding: 55px 20px;
     }
 
 }
@@ -686,7 +745,9 @@ body.koyu footer p {
     /* HEADER */
 
     header {
-        width: 100%;
+        flex-direction: column;
+        justify-content: center;
+        gap: 15px;
         padding: 15px 10px;
     }
 
@@ -695,47 +756,62 @@ body.koyu footer p {
     }
 
     .buttons {
+        flex-wrap: wrap;
+        justify-content: center;
         gap: 8px;
         width: 100%;
     }
 
     .buttons a {
         width: 105px;
-        height: 35px;
-        line-height: 35px;
+        height: 36px;
+        line-height: 36px;
         font-size: 11px;
+        letter-spacing: 0;
     }
 
     #temaButonu {
-        width: 35px;
-        height: 35px;
+        width: 38px;
+        height: 38px;
     }
 
-
-    /* KARŞILAMA */
+    /* KARŞILAMA ALANI */
 
     .karsilamaalani {
+        flex-direction: column;
+        min-height: auto;
         padding: 30px 15px;
-        gap: 20px;
+        gap: 25px;
+    }
+
+    #slogann {
+        justify-content: center;
+        width: 100%;
     }
 
     #slogann img {
         width: 100%;
         max-width: 320px;
+        height: auto;
+    }
+
+    #girismetni {
+        width: 100%;
+        max-width: 100%;
     }
 
     #girismetni h1 {
-        font-size: 25px;
+        font-size: 24px;
+        margin-bottom: 18px;
     }
 
     #girismetni p {
-        font-size: 16px;
-        line-height: 1.8;
+        font-size: 15px;
+        line-height: 1.7;
         text-align: left;
     }
 
-
-    /* KARTLAR */
+    /* SLOGAN ALANI */
 
     #kartlar {
         padding: 15px 0;
@@ -746,52 +822,116 @@ body.koyu footer p {
         height: auto;
     }
 
-
-    /* EĞİTİM */
+    /* EĞİTİM ALANI */
 
     .egitimalan {
-        padding: 45px 15px;
+        padding: 40px 15px;
+    }
+
+    .bolumbaslik {
+        margin-bottom: 30px;
     }
 
     .bolumbaslik h2 {
-        font-size: 27px;
+        font-size: 25px;
     }
 
     .bolumbaslik p {
-        font-size: 16px;
+        font-size: 14px;
         line-height: 1.6;
     }
+
+    /* EĞİTİM KARTLARI */
 
     .egitimkartlari {
         flex-direction: column;
         align-items: center;
+        gap: 20px;
     }
 
     .egitimkart {
         width: 100%;
         max-width: 400px;
+        min-height: auto;
+        padding: 25px 20px;
     }
 
+    .kartikon {
+        font-size: 38px;
+    }
+
+    .egitimkart h3 {
+        font-size: 20px;
+    }
+
+    .egitimkart p {
+        font-size: 14px;
+    }
 
     /* ALT ALAN */
 
     .alan1 {
-        padding: 45px 20px;
+        padding: 40px 15px;
     }
 
     .altalanicerik h2 {
-        font-size: 25px;
+        font-size: 23px;
     }
 
     .altalanicerik p {
-        font-size: 16px;
+        font-size: 15px;
+        line-height: 1.6;
     }
-
 
     /* FOOTER */
 
+    footer {
+        padding: 20px 10px;
+    }
+
     footer p {
-        font-size: 13px;
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+}
+
+
+/* KÜÇÜK TELEFONLAR */
+
+@media screen and (max-width: 350px) {
+
+    #resim img {
+        width: 85px;
+    }
+
+    .buttons {
+        gap: 6px;
+    }
+
+    .buttons a {
+        width: 95px;
+        font-size: 10px;
+    }
+
+    #girismetni h1 {
+        font-size: 21px;
+    }
+
+    #girismetni p {
+        font-size: 14px;
+    }
+
+    .bolumbaslik h2 {
+        font-size: 22px;
+    }
+
+    .egitimkart {
+        padding: 20px 15px;
+    }
+
+    .altalanicerik h2 {
+        font-size: 21px;
     }
 
 }
