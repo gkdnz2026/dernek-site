@@ -8,6 +8,10 @@
     font-family: 'Segoe UI', sans-serif;
 }
 
+a{
+    text-decoration: none;
+}
+
 html, body {
     min-height: 100%;
 }
@@ -45,6 +49,21 @@ header {
     display: block;
 }
 
+/* ptofil */
+
+.profilmenu {
+    position: relative;
+}
+
+#profilbutonu {
+    background: transparent;
+    border: 2px solid black;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+
+    border-radius: 50%;
+}
 
 /* MENÜ */
 
@@ -261,12 +280,13 @@ main {
     margin-bottom: 12px;
 }
 
-.aciklama p {
+.aciklama p{
     font-size: 14px;
     line-height: 1.7;
     color: #555;
     margin-bottom: 18px;
 }
+
 
 
 /* DETAY BUTONU */

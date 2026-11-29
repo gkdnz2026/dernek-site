@@ -9,6 +9,12 @@
     font-family: 'Segoe UI', sans-serif;
 }
 
+a{
+	text-decoration:none;
+	cursor:pointer;
+	color:#FFF;
+}
+
 body {
     background-color: #f4f7f6;
     color: #222;
@@ -48,6 +54,24 @@ header {
     margin-left: auto;
     margin-right: auto;
 }
+
+/* ptofil */
+
+.profilmenu {
+    position: relative;
+}
+
+#profilbutonu {
+    background: transparent;
+    border: 1px solid black;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+
+    border-radius: 50%;
+}
+
+
 
 
 /* ANİMASYONLU BUTONLAR */

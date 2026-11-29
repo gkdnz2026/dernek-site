@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>İletişim</title>
+    <link rel="stylesheet" href="egitimetkinlikler.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div id="resim">
+        <a href="index.html">
+          <img src="resim/logobyz.png" alt="Dernek logosu" />
+        </a>
+      </div>
+
+      <nav class="buttons">
+        <a href="egitimdestegi.html">ANA SAYFA</a>
+        <a href="egitimetkinlikler.html">ETKİNLİKLER</a>
+        <a href="kampanyalar.html">KAMPANYALAR</a>
+        <a href="imza.html">İMZA</a>
+        <a href="iletisim.html">İLETİŞİM</a>
+
+        <button id="temaButonu" aria-label="Temayı değiştir">🌙</button>
+      </nav>
+
+      <div class="profilmenu">
+        <button id="profilbutonu"><a href="kaydolmagiris.html">👤</a></button>
+      </div>
+    </header>
+
+    <!-- ANA İÇERİK -->
+    <main>
+      <!-- SAYFA BAŞLIĞI -->
+      <section class="baslik-alani">
+        <h1>Yetkili NO</h1>
+
+        <p>
+          Her çocuğun kaliteli eğitime ulaşabilmesi için birlikte çalışıyor,
+          geleceğe umut oluyoruz.
+        </p>
+      </section>
+
+      <!-- no lar -->
+      <section id="alan1">
+        <article class="etkinlik-kart">
+          <div class="logo">
+            <img src="resim/anonimlogo4.jpg" alt="Eğitim desteği" />
+          </div>
+
+          <div class="aciklama">
+            <span class="kategori">0555 987 65 43</span>
+            <h3>Mert Yıldırım</h3>
+
+            <p>
+              <b>Programlar ve Organizasyon Sorumlusu:</b> <br />
+              Derneğin eğitim faaliyetlerini planlamak ve yürütmek, seminer,
+              kurs ve atölyeler düzenlemek, okullarla ve eğitmenlerle iletişim
+              kurmak, eğitim programlarının takvimini oluşturmak ve
+              faaliyetlerin verimli şekilde gerçekleştirilmesini sağlamakla
+              görevlidir.
+            </p>
+            <a href="#" class="detay">Detaylı Bilgi →</a>
+          </div>
+        </article>
+
+        <article class="etkinlik-kart">
+          <div class="logo">
+            <img src="resim/anonimlogo4.jpg" alt="Kitap ve kırtasiye yardımı" />
+          </div>
+
+          <div class="aciklama">
+            <span class="kategori">0555 123 45 78</span>
+            <h3>Emirhan Demir</h3>
+
+            <p>
+              <b>Eğitim Destek ve Projeleri Sorumlusu</b> <br />
+              İhtiyaç sahibi öğrencilere eğitim yardımlarını ulaştırmak, kitap,
+              kırtasiye ve bilgisayar desteği kampanyalarını yürütmek,
+              öğrencilerin ihtiyaçlarını belirlemek, yeni projeler geliştirmek
+              ve fırsat eşitliğini destekleyen çalışmaları yürütmekle
+              görevlidir.
+            </p>
+
+            <a href="#" class="detay">Detaylı Bilgi →</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 Dernek | Tüm hakları saklıdır.</p>
+      <p>Birlikte daha iyi bir dünya mümkün.</p>
+    </footer>
+
+    <!-- TEMA DEĞİŞTİRME -->
+    <script>
+      const temaButonu = document.getElementById("temaButonu");
+
+      temaButonu.onclick = function () {
+        document.body.classList.toggle("koyu");
+
+        if (document.body.classList.contains("koyu")) {
+          temaButonu.innerHTML = "☀️";
+        } else {
+          temaButonu.innerHTML = "🌙";
+        }
+      };
+    </script>
+  </body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kampanyalar</title>
+    <link rel="stylesheet" href="egitimetkinlikler.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div id="resim">
+        <a href="index.html">
+          <img src="resim/logobyz.png" alt="Dernek logosu" />
+        </a>
+      </div>
+
+      <nav class="buttons">
+        <a href="egitimdestegi.html">ANA SAYFA</a>
+        <a href="egitimetkinlikler.html">ETKİNLİKLER</a>
+        <a href="kampanyalar.html">KAMPANYALAR</a>
+        <a href="imza.html">İMZA</a>
+        <a href="iletisim.html">İLETİŞİM</a>
+
+        <button id="temaButonu" aria-label="Temayı değiştir">🌙</button>
+      </nav>
+
+      <div class="profilmenu">
+        <button id="profilbutonu"><a href="kaydolmagiris.html">👤</a></button>
+      </div>
+    </header>
+
+    <!-- ANA İÇERİK -->
+    <main>
+      <!-- SAYFA BAŞLIĞI -->
+      <section class="baslik-alani">
+        <h1>Eğitim Kampanyalarımız</h1>
+
+        <p>
+          Her çocuğun kaliteli eğitime ulaşabilmesi için birlikte çalışıyor,
+          geleceğe umut oluyoruz.
+        </p>
+      </section>
+
+      <!-- kampanyalar -->
+      <section id="alan1">
+        <article class="etkinlik-kart">
+          <div class="logo">
+            <img src="resim/anonimlogo2.png" alt="Eğitim desteği" />
+          </div>
+
+          <div class="aciklama">
+            <span class="kategori">EĞİTİM</span>
+            <h3>Köy Okullarına Bilgisayar Desteği Kampanyası</h3>
+
+            <p>
+              Öğrencilerin bilişim teknolojilerine erişimini kolaylaştırmak
+              amacıyla ihtiyaç sahibi öğrencilere bilgisayar ve ekipman desteği
+              sağlıyoruz.
+            </p>
+
+            <a href="#" class="detay">Detaylı Bilgi →</a>
+          </div>
+        </article>
+
+        <article class="etkinlik-kart">
+          <div class="logo">
+            <img src="resim/anonimlogo2.png" alt="Kitap ve kırtasiye yardımı" />
+          </div>
+
+          <div class="aciklama">
+            <span class="kategori">YARDIMLAŞMA</span>
+            <h3>Bir Öğrenci de Sen Giydir Kampanyası</h3>
+
+            <p>
+              Maddi imkânları kısıtlı öğrencilere okul kıyafeti, çanta ve
+              kırtasiye malzemeleri ulaştırıyoruz.
+            </p>
+
+            <a href="#" class="detay">Detaylı Bilgi →</a>
+          </div>
+        </article>
+
+        <article class="etkinlik-kart">
+          <div class="logo">
+            <img src="resim/anonimlogo2.png" alt="Kodlama atölyesi" />
+          </div>
+
+          <div class="aciklama">
+            <span class="kategori">TEKNOLOJİ</span>
+            <h3>Geleceğin Öğrencileri İçin Eğitim Desteği Kampanyası</h3>
+
+            <p>
+              İhtiyaç sahibi öğrencilere yardımcı kaynak kitaplar, test
+              kitapları ve deneme sınavları sağlayarak eğitim hayatlarına
+              katkıda bulunuyoruz.
+            </p>
+
+            <a href="#" class="detay">Detaylı Bilgi →</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 Dernek | Tüm hakları saklıdır.</p>
+      <p>Birlikte daha iyi bir dünya mümkün.</p>
+    </footer>
+
+    <!-- TEMA DEĞİŞTİRME -->
+    <script>
+      const temaButonu = document.getElementById("temaButonu");
+
+      temaButonu.onclick = function () {
+        document.body.classList.toggle("koyu");
+
+        if (document.body.classList.contains("koyu")) {
+          temaButonu.innerHTML = "☀️";
+        } else {
+          temaButonu.innerHTML = "🌙";
+        }
+      };
+    </script>
+  </body>
+</html>
